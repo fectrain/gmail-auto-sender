@@ -108,25 +108,24 @@ WA +86 18959339019
 
 **示例邮件：**
 ```
-Subject: Quick hello from our massage chair factory in Fujian, China
+Subject: Quick hello from our xxx factory in Fujian, China
 
 Hi John,
 
-Hope you're doing well! We're reaching out from a massage chair
+Hope you're doing well! We're reaching out from a xxx
 factory in Fujian, China. We specialize in OEM/ODM work.
 
 We've been supporting companies in international markets who need
-quality partners for popular massage chairs.
+quality partners for popular products.
 
 If you're interested, I could share a few models we have.
 
 Can a short chat fit your schedule sometime next week?
 
 Best regards,
-Joey Chen
-Fujian Lohas Technology
-www.fjlohas.com
-WA +86 18959339019
+Jason
+Lohas Technology
+WA +86 xxx
 ```
 
 ---
@@ -376,10 +375,6 @@ A: 可以，运行 `launchctl start com.user.emailsender`
 
 **Q: 如何停止自动发送？**
 A: 运行 `launchctl unload ~/Library/LaunchAgents/com.yourname.emailsender.plist`
-
-### 日志位置
-- 标准输出: `/Users/sensor/cursor_project/email-auto-sender/log/out.log`
-- 错误输出: `/Users/sensor/cursor_project/email-auto-sender/log/err.log`
 
 ---
 
